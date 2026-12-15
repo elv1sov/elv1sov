@@ -1,16 +1,89 @@
-## Hi there 👋
+# Дмитрий Чернышев
 
-<!--
-**elv1sov/elv1sov** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Студент 2 курса Южного федерального университета по направлению «Информационные системы и технологии». Основное направление, в котором развиваюсь, — DevOps-инженерия.
 
-Here are some ideas to get you started:
+Мне интересно разбираться в устройстве Linux, автоматизации инфраструктуры, контейнеризации приложений, сетевых технологиях и мониторинге сервисов.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Plugin Delivery
+
+Проект по автоматизации сборки, версионирования и доставки плагинов.
+
+В рамках проекта:
+
+- настроил CI/CD через GitHub Actions;
+- настроил Self-hosted Runner на Fedora;
+- реализовал версионирование ресурсов на основе SHA-256;
+- автоматизировал публикацию плагинов с помощью Bash;
+- организовал разделение окружений Test и Release;
+- настроил HTTP-кэширование;
+- автоматизировал генерацию и обновление конфигурации Nginx;
+- реализовал механизм резервного копирования и rollback;
+- использовал Docker и Docker Compose.
+
+## Linux System Monitor
+
+[Репозиторий проекта](https://github.com/elv1sov/linux-system-monitor)
+
+Система мониторинга Linux с отправкой уведомлений в Telegram.
+
+- мониторинг загрузки CPU, RAM и дискового пространства;
+- проверка состояния системных сервисов;
+- настройка пороговых значений;
+- автоматическая отправка уведомлений;
+- логирование и обработка ошибок;
+- работа с Bash и systemd.
+
+## Nginx Health Monitor
+
+[Репозиторий проекта](https://github.com/elv1sov/nginx-health-monitor)
+
+Сервис автоматической проверки доступности Nginx.
+
+- проверка HTTP-кодов ответа;
+- обработка сетевых ошибок;
+- настройка systemd service и timer;
+- автоматический запуск проверок;
+- анализ системных журналов через journalctl.
+
+## Task Queue Service
+
+[Репозиторий проекта](https://github.com/elv1sov/task-queue-service)
+
+Сервис фоновой обработки задач на Go.
+
+- архитектура API и Worker;
+- контейнеризация приложения;
+- работа с PostgreSQL;
+- настройка Docker Compose;
+- конфигурация через переменные окружения.
+
+## Технические навыки
+
+- Linux: Ubuntu Server, Fedora;
+- автоматизация: Bash, Shell Scripting;
+- контейнеризация: Docker, Docker Compose;
+- CI/CD: GitHub Actions, Self-hosted Runner;
+- мониторинг: Prometheus, Grafana, Exporters;
+- администрирование: systemd, SSH, Firewall;
+- сети: TCP/IP, DNS, HTTP/HTTPS, SSL/TLS;
+- веб-серверы: Nginx;
+- языки программирования: Go, Python;
+- базы данных: PostgreSQL, MySQL, SQLite;
+- системы контроля версий: Git, GitHub.
+
+## Что изучаю сейчас
+
+- автоматизация инфраструктуры;
+- построение CI/CD-пайплайнов;
+- мониторинг и сбор метрик;
+- администрирование Linux;
+- диагностика инфраструктурных и сетевых проблем.
+
+## Контакты
+
+Открыт к предложениям на позицию DevOps Engineer Intern.
+
+Готов работать 40 часов в неделю.
+
+- Telegram: [@elv1sov](https://t.me/elv1sov)
+- Email: mrdimals@mail.ru
